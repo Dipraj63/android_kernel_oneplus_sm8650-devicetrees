@@ -290,19 +290,19 @@
 
 		trips {
 			pm8550b_trip0: trip0 {
-				temperature = <95000>;
+				temperature = <145000>;
 				hysteresis = <0>;
 				type = "passive";
 			};
 
 			pm8550b_trip1: trip1 {
-				temperature = <115000>;
+				temperature = <150000>;
 				hysteresis = <0>;
 				type = "passive";
 			};
 
 			pm8550b_trip2: trip2 {
-				temperature = <145000>;
+				temperature = <155000>;
 				hysteresis = <0>;
 				type = "critical";
 			};
@@ -329,7 +329,7 @@
 			};
 
 			trip2 {
-				temperature = <145000>;
+				temperature = <155000>;
 				hysteresis = <0>;
 				type = "critical";
 			};

@@ -137,13 +137,13 @@
 		thermal-sensors = <&pmk8550_vadc PM8550B_ADC5_GEN3_AMUX_THM1_BATT_THERM_100K_PU>;
 		trips {
 			active-config0 {
-				temperature = <125000>;
+				temperature = <145000>;
 				hysteresis = <1000>;
 				type = "passive";
 			};
 
 			active-config1 {
-				temperature = <125000>;
+				temperature = <145000>;
 				hysteresis = <1000>;
 				type = "passive";
 			};

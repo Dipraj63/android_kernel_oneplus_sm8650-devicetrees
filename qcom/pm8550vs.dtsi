@@ -109,19 +109,19 @@
 
 		trips {
 			pm8550vs_c_trip0: trip0 {
-				temperature = <95000>;
+				temperature = <145000>;
 				hysteresis = <0>;
 				type = "passive";
 			};
 
 			pm8550vs_c_trip1: trip1 {
-				temperature = <115000>;
+				temperature = <150000>;
 				hysteresis = <0>;
 				type = "passive";
 			};
 
 			pm8550vs_c_trip2: trip2 {
-				temperature = <145000>;
+				temperature = <155000>;
 				hysteresis = <0>;
 				type = "critical";
 			};
@@ -136,19 +136,19 @@
 
 		trips {
 			pm8550vs_d_trip0: trip0 {
-				temperature = <95000>;
+				temperature = <145000>;
 				hysteresis = <0>;
 				type = "passive";
 			};
 
 			pm8550vs_d_trip1: trip1 {
-				temperature = <115000>;
+				temperature = <150000>;
 				hysteresis = <0>;
 				type = "passive";
 			};
 
 			pm8550vs_d_trip2: trip2 {
-				temperature = <145000>;
+				temperature = <155000>;
 				hysteresis = <0>;
 				type = "critical";
 			};
@@ -163,19 +163,19 @@
 
 		trips {
 			pm8550vs_e_trip0: trip0 {
-				temperature = <95000>;
+				temperature = <145000>;
 				hysteresis = <0>;
 				type = "passive";
 			};
 
 			pm8550vs_e_trip1: trip1 {
-				temperature = <115000>;
+				temperature = <150000>;
 				hysteresis = <0>;
 				type = "passive";
 			};
 
 			pm8550vs_e_trip2: trip2 {
-				temperature = <145000>;
+				temperature = <155000>;
 				hysteresis = <0>;
 				type = "critical";
 			};
@@ -190,19 +190,19 @@
 
 		trips {
 			pm8550vs_g_trip0: trip0 {
-				temperature = <95000>;
+				temperature = <145000>;
 				hysteresis = <0>;
 				type = "passive";
 			};
 
 			pm8550vs_g_trip1: trip1 {
-				temperature = <115000>;
+				temperature = <150000>;
 				hysteresis = <0>;
 				type = "passive";
 			};
 
 			pm8550vs_g_trip2: trip2 {
-				temperature = <145000>;
+				temperature = <155000>;
 				hysteresis = <0>;
 				type = "critical";
 			};

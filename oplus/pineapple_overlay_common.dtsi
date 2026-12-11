@@ -18,6 +18,7 @@
     //#ifdef CONFIG_OPLUS_OMRG
     oplus-omrg {
         compatible = "oplus,oplus-omrg";
+        status = "disabled";
         oplus-omrg0 {
                 oplus,divider-cells = <2>;
                 oplus,omrg-master = <&CPU5 1497600 1920000>, <&CPU2 1497600 1920000>;

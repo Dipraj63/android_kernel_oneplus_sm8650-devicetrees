@@ -188,29 +188,25 @@
 		thermal-sensors = <&pmk8550_vadc PM8550_ADC5_GEN3_AMUX_THM1_100K_PU>;
 		trips {
 			active-config0 {
-				temperature = <125000>;
+				temperature = <145000>;
 				hysteresis = <1000>;
 				type = "passive";
 			};
 
 			active-config1 {
-				temperature = <125000>;
+				temperature = <145000>;
 				hysteresis = <1000>;
 				type = "passive";
 			};
 
 			skin_msm_config0: skin-msm-config0 {
-				temperature = <60000>;
+				temperature = <145000>;
 				hysteresis = <10000>;
 				type = "passive";
 			};
 		};
 
 		cooling-maps {
-			gpu_dump_skip {
-				trip = <&skin_msm_config0>;
-				cooling-device = <&gpu_dump_skip_cdev 1 1>;
-			};
 		};
 	};
 
@@ -220,13 +216,13 @@
 		thermal-sensors = <&pmk8550_vadc PM8550_ADC5_GEN3_AMUX_THM2_100K_PU>;
 		trips {
 			active-config0 {
-				temperature = <125000>;
+				temperature = <145000>;
 				hysteresis = <1000>;
 				type = "passive";
 			};
 
 			active-config1 {
-				temperature = <125000>;
+				temperature = <145000>;
 				hysteresis = <1000>;
 				type = "passive";
 			};
@@ -239,13 +235,13 @@
 		thermal-sensors = <&pmk8550_vadc PM8550_ADC5_GEN3_AMUX_THM3_100K_PU>;
 		trips {
 			active-config0 {
-				temperature = <125000>;
+				temperature = <145000>;
 				hysteresis = <1000>;
 				type = "passive";
 			};
 
 			active-config1 {
-				temperature = <125000>;
+				temperature = <145000>;
 				hysteresis = <1000>;
 				type = "passive";
 			};
@@ -258,13 +254,13 @@
 		thermal-sensors = <&pmk8550_vadc PM8550_ADC5_GEN3_AMUX_THM4_100K_PU>;
 		trips {
 			active-config0 {
-				temperature = <125000>;
+				temperature = <145000>;
 				hysteresis = <1000>;
 				type = "passive";
 			};
 
 			active-config1 {
-				temperature = <125000>;
+				temperature = <145000>;
 				hysteresis = <1000>;
 				type = "passive";
 			};
@@ -277,13 +273,13 @@
 		thermal-sensors = <&pmk8550_vadc PM8550_ADC5_GEN3_AMUX_THM5_100K_PU>;
 		trips {
 			active-config0 {
-				temperature = <125000>;
+				temperature = <145000>;
 				hysteresis = <1000>;
 				type = "passive";
 			};
 
 			active-config1 {
-				temperature = <125000>;
+				temperature = <145000>;
 				hysteresis = <1000>;
 				type = "passive";
 			};
@@ -296,13 +292,13 @@
 		thermal-sensors = <&pmk8550_vadc PM8550B_ADC5_GEN3_AMUX_THM4_USB_THERM_100K_PU>;
 		trips {
 			active-config0 {
-				temperature = <125000>;
+				temperature = <145000>;
 				hysteresis = <1000>;
 				type = "passive";
 			};
 
 			active-config1 {
-				temperature = <125000>;
+				temperature = <145000>;
 				hysteresis = <1000>;
 				type = "passive";
 			};
@@ -315,13 +311,13 @@
 		thermal-sensors = <&pmk8550_vadc PM8550B_ADC5_GEN3_AMUX_THM6_GPIO10_100K_PU>;
 		trips {
 			active-config0 {
-				temperature = <125000>;
+				temperature = <145000>;
 				hysteresis = <1000>;
 				type = "passive";
 			};
 
 			active-config1 {
-				temperature = <125000>;
+				temperature = <145000>;
 				hysteresis = <1000>;
 				type = "passive";
 			};
@@ -334,49 +330,49 @@
 		thermal-sensors = <&pmk8550_vadc PMK8550_ADC5_GEN3_AMUX_THM1_XO_THERM_100K_PU>;
 		trips {
 			active-config0 {
-				temperature = <125000>;
+				temperature = <145000>;
 				hysteresis = <1000>;
 				type = "passive";
 			};
 
 			active-config1 {
-				temperature = <125000>;
+				temperature = <145000>;
 				hysteresis = <1000>;
 				type = "passive";
 			};
 
 			xo_config0: xo-config0 {
-				temperature = <78000>;
+				temperature = <145000>;
 				hysteresis = <8000>;
 				type = "passive";
 			};
 
 			xo_config1: xo-config1 {
-				temperature = <80000>;
+				temperature = <145000>;
 				hysteresis = <10000>;
 				type = "passive";
 			};
 
 			display_test_config1: display-test-config1 {
-				temperature = <125000>;
+				temperature = <145000>;
 				hysteresis = <1000>;
 				type = "passive";
 			};
 
 			display_test_config2: display-test-config2 {
-				temperature = <125000>;
+				temperature = <145000>;
 				hysteresis = <1000>;
 				type = "passive";
 			};
 
 			display_test_config3: display-test-config3 {
-				temperature = <125000>;
+				temperature = <145000>;
 				hysteresis = <1000>;
 				type = "passive";
 			};
 
 			display_test_config4: display-test-config4 {
-				temperature = <125000>;
+				temperature = <145000>;
 				hysteresis = <1000>;
 				type = "passive";
 			};

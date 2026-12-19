@@ -1,0 +1,63 @@
+#include <dt-bindings/thermal/thermal_qti.h>
+
+&thermal_zones {
+	socd {
+		cooling-maps {
+		};
+	};
+
+	pm8550b-bcl-lvl0 {
+		cooling-maps {
+		};
+	};
+
+	pm8550b-bcl-lvl1 {
+		cooling-maps {
+		};
+	};
+
+	pm8550b-bcl-lvl2 {
+		cooling-maps {
+		};
+	};
+
+	pm8550-bcl-lvl0 {
+		cooling-maps {
+		};
+	};
+
+	pm8550-bcl-lvl1 {
+		cooling-maps {
+		};
+	};
+
+	pm8550-bcl-lvl2 {
+		cooling-maps {
+		};
+	};
+
+	pm8550vs_e_tz {
+		cooling-maps {
+		};
+	};
+
+	pm8550vs_d_tz {
+		cooling-maps {
+		};
+	};
+
+	pm8550vs_g_tz {
+		cooling-maps {
+		};
+	};
+
+	pm8550ve_tz {
+		cooling-maps {
+		};
+	};
+
+	xo-therm {
+		cooling-maps {
+		};
+	};
+};
